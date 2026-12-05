@@ -1,23 +1,30 @@
 # Tiago Caetano Melo — Portfólio Profissional
 
-Landing Page profissional para apresentação de formação acadêmica, qualificações, conhecimentos e projetos práticos em tecnologia.
+Portfólio pessoal publicado com GitHub Pages. Apresenta formação, qualificações, competências e projetos práticos nas áreas de desenvolvimento web, automação e tecnologia.
 
-## Conteúdo
-- `index.html` — estrutura e conteúdo do portfólio.
+## Estrutura
+- `index.html` — conteúdo e seções do portfólio.
 - `style.css` — identidade visual e layout responsivo.
 - `avatar.png` — imagem de perfil.
 
-## Tecnologias
-HTML5 e CSS3.
+## Conteúdo apresentado
+- Formação em Tecnologia em Logística e graduação em Análise e Desenvolvimento de Sistemas.
+- Capacitações em desenvolvimento Front-End, Inteligência Artificial, Machine Learning, segurança e gestão.
+- Projetos: TóquioTV+, Tóquio Modas, CH-Ozônio e Automação WhatsApp.
+- Canais profissionais: GitHub, LinkedIn, e-mail e WhatsApp.
 
-## Publicação com GitHub Pages
-1. Envie os três arquivos para a raiz deste repositório.
-2. Abra **Settings → Pages**.
-3. Em **Build and deployment**, selecione **Deploy from a branch**.
-4. Escolha a branch `main` e a pasta `/ (root)`.
-5. Clique em **Save** e aguarde a publicação.
+## Executar localmente
+Abra `index.html` em um navegador. Não é necessário instalar dependências.
 
-## Contato
-- E-mail: contactstiago01@gmail.com
-- GitHub: https://github.com/contactstiago01-source
-- LinkedIn: https://www.linkedin.com/in/tiago-caetano-4463783bb/
+## Publicação
+O GitHub Pages deve usar a branch `main` e a pasta `/ (root)`.
+
+## Links
+- **Portfólio:** https://contactstiago01-source.github.io/Landing-Page/
+- **GitHub:** https://github.com/contactstiago01-source
+- **LinkedIn:** https://www.linkedin.com/in/tiago-caetano-4463783bb/
+- **WhatsApp:** https://wa.me/5595984229142
+- **E-mail:** contactstiago01@gmail.com
+
+---
+Desenvolvido por Tiago Caetano Melo.
