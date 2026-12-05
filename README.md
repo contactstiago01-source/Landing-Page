@@ -1,5 +1,8 @@
 # Tiago Caetano Melo — Portfólio Profissional
 
+> **Categoria:** Portfólio profissional  
+> **Objetivo:** apresentar competências, formação e projetos a recrutadores.
+
 Portfólio pessoal publicado com GitHub Pages. Apresenta formação, qualificações, competências e projetos práticos nas áreas de desenvolvimento web, automação e tecnologia.
 
 ## Estrutura
